@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="C Paint.vcxproj" Id="5252eedd-178f-470c-94c8-dd23feeb602d" />
+</Solution>
